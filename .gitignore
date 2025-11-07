@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Exercise solutions and outputs
+solutions/
+output/
+downloads/
+temp/
+test_files/
+*.log
+
+# Sensitive data
+config.ini
+.env
+credentials.json
+secrets.py
+
+
+
